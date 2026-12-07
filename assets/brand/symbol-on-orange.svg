@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 100 118" fill="none">
+<g id="mark">
+  <rect id="shape" x="16" y="30" width="44" height="72" fill="#111110"/>
+  <path id="one" d="M23.2 100 V24.2 Q16.8 29.8 11.2 33.4 Q5.9 36.9 0 39.2 V20.6 Q4.2 18.9 8.6 16.2 Q13.2 13.4 18.1 8.9 Q23.2 4.2 29.4 0 H42.0 V100 Z" transform="translate(66,8) scale(0.50)" fill="#24573C"/>
+</g>
+</svg>
